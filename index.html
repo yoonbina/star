@@ -1,0 +1,131 @@
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>스타</title>
+
+    <style>
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 1rem;
+            text-align: center;
+            padding: 20px;
+        }
+
+        figure {
+            margin: 0;
+            width: 100%;
+        }
+
+        img {
+            width: min(70vw, 420px);
+            max-width: 100%;
+            height: auto;
+        }
+
+        figcaption {
+            margin-top: 1rem;
+            font-size: clamp(16px, 2vw, 20px);
+        }
+
+        section {
+            width: 100%;
+            margin-top: 1rem;
+        }
+
+        section p {
+            font-size: clamp(14px, 2vw, 18px);
+        }
+
+        input[type="file"] {
+            max-width: 100%;
+        }
+
+        form {
+            width: 100%;
+        }
+
+        form p {
+            font-size: clamp(16px, 2vw, 20px);
+            margin: 1rem;
+        }
+
+        button {
+            font-size: clamp(20px, 4vw, 32px);
+            padding: 1rem 2rem;
+            max-width: 100%;
+        }
+
+        button:active {
+            transform: translateY(4px);
+        }
+
+        @media (max-width: 600px) {
+
+            body {
+                padding: 15px;
+                gap: 0.5rem;
+            }
+
+            img {
+                width: 80vw;
+            }
+
+            button {
+                width: 90%;
+                padding: 1rem;
+            }
+
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <figure>
+        <img src="spiral star.png" alt="spiral star">
+        <figcaption>
+            🌟당신은 스타입니다🌟
+        </figcaption>
+    </figure>
+
+    <section>
+        <p>스타가 된 당신의 사진을 보여주세요</p>
+        <input type="file" accept="image/*">
+    </section>
+
+    <form>
+        <p>인생은 어떠세요?</p>
+
+        <p>
+            <label>
+                <input type="radio" name="quality of life" value="Happy">
+                행복해
+            </label>
+        </p>
+
+        <p>
+            <label>
+                <input type="radio" name="quality of life" value="Satisfied">
+                만족해
+            </label>
+        </p>
+
+        <button type="button">자신을 믿나요?</button>
+    </form>
+
+</body>
+</html>
